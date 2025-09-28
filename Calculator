@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+int main(){
+	int input1;
+	int input2;
+	int operation;
+	char ch;
+	char n,y;
+	do
+	{
+	cout<<"Enter 1st number:";
+	cin>>input1;
+	cout<<"Enetr 2nd Number:";
+	cin>>input2;
+	cout<<"What you want to do?"<<endl;
+	cout<<"1.plus(+)"<<endl;
+	cout<<"2.minus(-)"<<endl;
+	cout<<"3.Multiply(x)"<<endl;
+	cout<<"4.Divide(/)"<<endl;
+	cin>>operation;
+	if (operation==1)
+	cout<<"Ans: "<<input1+input2;
+	else if(operation==2)
+	cout<<"Ans: "<<input1-input2;
+	else if(operation==3)
+	cout<<"Ans: "<<input1*input2;
+	else if(operation==4)
+	cout<<"Ans: "<<input1/input2;
+	else
+	cout<<"Invalid operation!";
+	cout<<endl;
+	cout<<"Do you want to continue?(y/n): ";
+	cin>>ch;
+	}
+	while(ch!='n');{
+		cout<<"Thank you fool idiot!";
+	}
+	return 0;
+}
